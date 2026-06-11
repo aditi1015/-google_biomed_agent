@@ -13,8 +13,10 @@ BiomedGuard addresses the critical "maintenance gap" in intensive care units. By
 git clone https://github.com/aditi1015/-google_biomed_agent.git
 cd -google_biomed_agent
 
-3. Install dependencies
-4. Configure your environment
+3. Install dependencies- pip install -r requirements.txt
+4. Configure your environment-Create a .env file in the root directory and add your API key:
+
+GOOGLE_API_KEY=your_actual_api_key_here
 5. Run the agent python run_agent.py
 
 
