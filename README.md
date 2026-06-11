@@ -20,7 +20,8 @@ GOOGLE_API_KEY=your_actual_api_key_here
 5. Run the agent python run_agent.py
 
 
- Key Features
+6. Key Features:
+   
 Real-time Drift Detection: Continuously monitors telemetry to identify precision loss in medical devices.
 
 Autonomous Work-Order Generation: Automatically formats maintenance tickets, reducing administrative burden on staff.
